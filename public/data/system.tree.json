@@ -1,0 +1,922 @@
+[
+  {
+    "name": "Interpretação de Texto (Compreensão e Interpretação)",
+    "value": 30,
+    "children": [
+      {
+        "name": "Compreensão literal",
+        "value": 30,
+        "children": [
+          {
+            "name": "Identificar informação explícita",
+            "value": 15
+          },
+          {
+            "name": "Localizar trechos",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Interpretação",
+        "value": 30,
+        "children": [
+          {
+            "name": "Inferências",
+            "value": 15
+          },
+          {
+            "name": "Ideia principal",
+            "value": 15
+          },
+          {
+            "name": "Ideias secundárias",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Tipologia textual",
+        "value": 30,
+        "children": [
+          {
+            "name": "Narrativo",
+            "value": 15
+          },
+          {
+            "name": "Descritivo",
+            "value": 15
+          },
+          {
+            "name": "Dissertativo",
+            "value": 15
+          },
+          {
+            "name": "Injuntivo",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Gêneros textuais",
+        "value": 30,
+        "children": [
+          {
+            "name": "Artigo",
+            "value": 15
+          },
+          {
+            "name": "Crônica",
+            "value": 15
+          },
+          {
+            "name": "Notícia",
+            "value": 15
+          },
+          {
+            "name": "Texto publicitário",
+            "value": 15
+          },
+          {
+            "name": "Texto científico",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Coesão e coerência",
+        "value": 30,
+        "children": [
+          {
+            "name": "Conectivos",
+            "value": 15
+          },
+          {
+            "name": "Referenciação",
+            "value": 15
+          },
+          {
+            "name": "Notícia",
+            "value": 15
+          },
+          {
+            "name": "Progressão textual",
+            "value": 15
+          },
+          {
+            "name": "Gráficos (Interpretação)",
+            "value": 15
+          },
+          {
+            "name": "Tirinhas (Interpretação)",
+            "value": 15
+          },
+          {
+            "name": "Charges (Interpretação)",
+            "value": 15
+          },
+          {
+            "name": "Poemas (Interpretação)",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Intencionalidade do autor",
+        "value": 5
+      },
+      {
+        "name": "Ambiguidade",
+        "value": 5
+      },
+      {
+        "name": "Ironia / humor",
+        "value": 5
+      },
+      {
+        "name": "Pressupostos e subentendidos",
+        "value": 5
+      }
+    ]
+  },
+  {
+    "name": "Gramática (Morfologia)",
+    "value": 50,
+    "children": [
+      {
+        "name": "Classes de Palavras",
+        "value": 20,
+        "children": [
+          {
+            "name": "Substantivo",
+            "value": 15,
+            "children": [
+              {
+                "name": "classificação",
+                "value": 15,
+                "url": "/rigidez"
+              },
+              {
+                "name": "gênero",
+                "value": 15,
+                "url": "/rigidez"
+              },
+              {
+                "name": "número",
+                "value": 15,
+                "url": "/rigidez"
+              },
+              {
+                "name": "grau",
+                "value": 15,
+                "url": "/rigidez"
+              }
+            ]
+          },
+          {
+            "name": "Adjetivo",
+            "value": 8,
+            "children": [
+              {
+                "name": "locução adjetiva",
+                "value": 8
+              },
+              {
+                "name": "flexões",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "name": "Artigo",
+            "value": 3
+          },
+          {
+            "name": "Numeral",
+            "value": 3
+          },
+          {
+            "name": "Pronome",
+            "value": 8,
+            "children": [
+              {
+                "name": "pessoais",
+                "value": 8
+              },
+              {
+                "name": "possessivos",
+                "value": 8
+              },
+              {
+                "name": "demonstrativos",
+                "value": 8
+              },
+              {
+                "name": "relativos",
+                "value": 8
+              },
+              {
+                "name": "indefinidos",
+                "value": 8
+              },
+              {
+                "name": "interrogativos",
+                "value": 8
+              },
+              {
+                "name": "tratamento",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "name": "Verbo",
+            "value": 8,
+            "children": [
+              {
+                "name": "tempos",
+                "value": 8
+              },
+              {
+                "name": "modos",
+                "value": 8
+              },
+              {
+                "name": "conjugações",
+                "value": 8
+              },
+              {
+                "name": "vozes",
+                "value": 8
+              },
+              {
+                "name": "regulares e irregulares",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "name": "Advérbio",
+            "value": 8,
+            "children": [
+              {
+                "name": "locuções adverbiais",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "name": "Preposição",
+            "value": 3
+          },
+          {
+            "name": "Conjunção",
+            "value": 8,
+            "children": [
+              {
+                "name": "coordenativas",
+                "value": 8
+              },
+              {
+                "name": "subordinativas",
+                "value": 8
+              }
+            ]
+          },
+          {
+            "name": "Interjeição",
+            "value": 3
+          },
+          {
+            "name": "Palavras denotativas",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Estrutura das Palavras",
+        "value": 10,
+        "children": [
+          {
+            "name": "Radical",
+            "value": 2
+          },
+          {
+            "name": "Prefixo",
+            "value": 2
+          },
+          {
+            "name": "Sufixo",
+            "value": 2
+          },
+          {
+            "name": "Desinência",
+            "value": 2
+          },
+          {
+            "name": "Vogal temática",
+            "value": 2
+          },
+          {
+            "name": "Tema",
+            "value": 2
+          },
+          {
+            "name": "Vogal / consoante de ligação",
+            "value": 2
+          },
+          {
+            "name": "Morfemas",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "name": "Formação de Palavras",
+        "value": 10,
+        "children":[
+          {
+            "name":"Derivação",
+            "value": 5,
+            "children":[
+              {
+                "name": "Prefixal",
+                "value":1
+              },
+              {
+                "name": "Sufixal",
+                "value":1
+              },
+              {
+                "name": "Prefixal + sufixal",
+                "value":1
+              },
+              {
+                "name": "Parassintética",
+                "value":1
+              },
+              {
+                "name": "Regressiva",
+                "value":1
+              },
+              {
+                "name": "Imprópria",
+                "value":1
+              }
+            ]
+          },
+          {
+            "name":"Composição",
+            "value": 5,
+            "children":[
+              {
+                "name": "Justaposição",
+                "value":1
+              },
+              {
+                "name": "SufiAglutinaçãoxal",
+                "value":1
+              },
+              {
+                "name": "Abreviação",
+                "value":1
+              },
+              {
+                "name": "Sigla",
+                "value":1
+              },
+              {
+                "name": "Hibridismo",
+                "value":1
+              },
+              {
+                "name": "Onomatopeia",
+                "value":1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sintaxe",
+    "value": 25,
+    "children": [
+      {
+        "name": "Termos da oração",
+        "value": 15,
+        "children": [
+          {
+            "name": "Sujeito",
+            "value": 15,
+            "children": [
+              {
+                "name": "simples",
+                "value": 15
+              },
+              {
+                "name": "composto",
+                "value": 15
+              },
+              {
+                "name": "oculto",
+                "value": 15
+              },
+              {
+                "name": "indeterminado",
+                "value": 15
+              },
+              {
+                "name": "inexistente",
+                "value": 15
+              }
+            ]
+          },
+          {
+            "name": "Predicado",
+            "value": 15,
+            "children": [
+              {
+                "name": "verbal",
+                "value": 15
+              },
+              {
+                "name": "nominal",
+                "value": 15
+              },
+              {
+                "name": "verbo-nominal",
+                "value": 15
+              }
+            ]
+          },
+          {
+            "name": "Predicativo",
+            "value": 15
+          },
+          {
+            "name": "Complementos verbais",
+            "value": 15,
+            "children": [
+              {
+                "name": "objeto direto",
+                "value": 15
+              },
+              {
+                "name": "objeto indireto",
+                "value": 15
+              }
+            ]
+          },
+          {
+            "name": "Complemento nominal",
+            "value": 15
+          },
+          {
+            "name": "Agente da passiva",
+            "value": 15
+          },
+          {
+            "name": "Adjunto adnominal",
+            "value": 15
+          },
+          {
+            "name": "Adjunto adverbial",
+            "value": 15
+          },
+          {
+            "name": "Aposto",
+            "value": 15
+          },
+          {
+            "name": "Vocativo",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Período composto",
+        "value": 10,
+        "children": [
+          {
+            "name": "Coordenação",
+            "value": 6
+          },
+          {
+            "name": "Subordinação",
+            "value": 4,
+            "children": [
+              {
+                "name": "substantivas",
+                "value": 3
+              },
+              {
+                "name": "adjetivas",
+                "value": 3
+              },
+              {
+                "name": "adverbiais",
+                "value": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Concordância",
+        "value": 10,
+        "children": [
+          {
+            "name": "Concordância verbal",
+            "value": 6
+          },
+          {
+            "name": "Concordância nominal",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "name": "Regência",
+        "value": 10,
+        "children": [
+          {
+            "name": "Regência verbal",
+            "value": 6
+          },
+          {
+            "name": "Regência nominal",
+            "value": 6
+          },
+          {
+            "name": "Uso da crase",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "name": "Colocação pronominal",
+        "value": 10,
+        "children": [
+          {
+            "name": "Próclise",
+            "value": 6
+          },
+          {
+            "name": "Mesóclise",
+            "value": 6
+          },
+          {
+            "name": "Ênclise",
+            "value": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pontuação",
+    "value": 10,
+    "children": [
+      {
+        "name": "Vírgula",
+        "value": 15
+      },
+      {
+        "name": "Ponto e vírgula",
+        "value": 15
+      },
+      {
+        "name": "Dois pontos",
+        "value": 15
+      },
+      {
+        "name": "Travessão",
+        "value": 15
+      },
+      {
+        "name": "Parênteses",
+        "value": 15
+      },
+      {
+        "name": "Aspas",
+        "value": 15
+      },
+      {
+        "name": "Reticências",
+        "value": 15
+      },
+      {
+        "name": "Ponto final",
+        "value": 15
+      }
+    ]
+  },
+  {
+    "name": "Semântica (Significado das Palavras)",
+    "value": 35,
+    "children": [
+      {
+        "name": "Sinonímia",
+        "value": 15
+      },
+      {
+        "name": "Antonímia",
+        "value": 15
+      },
+      {
+        "name": "Polissemia",
+        "value": 15
+      },
+      {
+        "name": "Denotação e conotação",
+        "value": 3
+      },
+      {
+        "name": "Ambiguidade",
+        "value": 15
+      },
+      {
+        "name": "Homonímia",
+        "value": 15,
+        "children": [
+          {
+            "name": "homônimos perfeitos",
+            "value": 6
+          },
+          {
+            "name": "homófonos",
+            "value": 6
+          },
+          {
+            "name": "homógrafos",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "name": "Campo semântico",
+        "value": 15
+      },
+      {
+        "name": "Figuras de linguagem",
+        "value": 15,
+        "children": [
+          {
+            "name": "metáfora",
+            "value": 6
+          },
+          {
+            "name": "metonímia",
+            "value": 6
+          },
+          {
+            "name": "hipérbole",
+            "value": 6
+          },
+          {
+            "name": "eufemismo",
+            "value": 6
+          },
+          {
+            "name": "ironia",
+            "value": 6
+          },
+          {
+            "name": "personificação",
+            "value": 6
+          },
+          {
+            "name": "antítese",
+            "value": 6
+          },
+          {
+            "name": "paradoxo",
+            "value": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ortografia",
+    "value": 25,
+    "children": [
+      {
+        "name": "Regras de acentuação",
+        "value": 15
+      },
+      {
+        "name": "Novo acordo ortográfico",
+        "value": 15
+      },
+      {
+        "name": "Uso do hífen",
+        "value": 15
+      },
+      {
+        "name": "Emprego de letras",
+        "value": 15,
+        "children": [
+          {
+            "name": "s / ss / ç / sc / sç",
+            "value": 3
+          },
+          {
+            "name": "g / j",
+            "value": 3
+          },
+          {
+            "name": "x / ch",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Maiúsculas e minúsculas",
+        "value": 15
+      },
+      {
+        "name": "Separação silábica",
+        "value": 15
+      }
+    ]
+  },
+  {
+    "name": "Redação",
+    "value": 25,
+    "children": [
+      {
+        "name": "Princípios da redação",
+        "value": 15,
+        "children": [
+          {
+            "name": "clareza",
+            "value": 15
+          },
+          {
+            "name": "concisão",
+            "value": 15
+          },
+          {
+            "name": "formalidade",
+            "value": 15
+          },
+          {
+            "name": "impessoalidade",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Tipos de documentos",
+        "value": 15,
+        "children": [
+          {
+            "name": "Ofício",
+            "value": 15
+          },
+          {
+            "name": "Memorando",
+            "value": 15
+          },
+          {
+            "name": "Exposição de motivos",
+            "value": 15
+          },
+          {
+            "name": "Aviso",
+            "value": 15
+          },
+          {
+            "name": "Mensagem",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "name": "Padronização",
+        "value": 10
+      },
+      {
+        "name": "Pronomes de tratamento",
+        "value": 10
+      },
+      {
+        "name": "Fechos e vocativos",
+        "value": 10
+      }
+    ]
+  },
+  {
+    "name": "Reescrita / Transformação de Frases",
+    "value": 25,
+    "children": [
+      {
+        "name": "Manutenção de sentido",
+        "value": 15
+      },
+      {
+        "name": "Substituição de conectivos",
+        "value": 15
+      },
+      {
+        "name": "Voz ativa / passiva",
+        "value": 15
+      },
+      {
+        "name": "Discurso direto / indireto",
+        "value": 15
+      },
+      {
+        "name": "Paráfrase",
+        "value": 15
+      },
+      {
+        "name": "Reorganização sintática",
+        "value": 15
+      }
+    ]
+  },
+  {
+    "name": "Estilística",
+    "value": 25,
+    "children": [
+      {
+        "name": "Figuras de linguagem",
+        "value": 15
+      },
+      {
+        "name": "Vícios de linguagem",
+        "value": 10,
+        "children": [
+          {
+            "name": "pleonasmo vicioso",
+            "value": 6
+          },
+          {
+            "name": "barbarismo",
+            "value": 6
+          },
+          {
+            "name": "solecismo",
+            "value": 6
+          },
+          {
+            "name": "ambiguidade",
+            "value": 6
+          },
+          {
+            "name": "barbarismo",
+            "value": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fonética e Fonologia",
+    "value": 25,
+    "children": [
+      {
+        "name": "Fonema x letra",
+        "value": 15
+      },
+      {
+        "name": "Encontros vocálicos",
+        "value": 10,
+        "children": [
+          {
+            "name": "ditongo",
+            "value": 6
+          },
+          {
+            "name": "tritongo",
+            "value": 6
+          },
+          {
+            "name": "hiato",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "name": "Encontros consonantais",
+        "value": 15
+      },
+      {
+        "name": "Dígrafos",
+        "value": 15
+      },
+      {
+        "name": "Sílaba",
+        "value": 15
+      },
+      {
+        "name": "Classificação tônica",
+        "value": 15
+      }
+    ]
+  }
+]

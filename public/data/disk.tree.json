@@ -1,0 +1,92 @@
+[
+  {
+    "name": "C:",
+    "value": 120000,
+    "children": [
+      {
+        "name": "Program Files",
+        "value": 45000,
+        "children": [
+          {
+            "name": "NodeJS",
+            "value": 12000,
+            "children": [
+              { "name": "node.exe", "value": 4000 },
+              { "name": "npm", "value": 3000 },
+              { "name": "corepack", "value": 5000 }
+            ]
+          },
+          {
+            "name": "Google",
+            "value": 10000,
+            "children": [
+              { "name": "Chrome", "value": 7000 },
+              { "name": "UpdateService", "value": 3000 }
+            ]
+          },
+          {
+            "name": "Docker",
+            "value": 23000,
+            "children": [
+              { "name": "Images", "value": 15000 },
+              { "name": "Volumes", "value": 8000 }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Users",
+        "value": 50000,
+        "children": [
+          {
+            "name": "Richard",
+            "value": 30000,
+            "children": [
+              {
+                "name": "Documents",
+                "value": 10000,
+                "children": [
+                  { "name": "ERP", "value": 5000 },
+                  { "name": "Notas", "value": 5000 }
+                ]
+              },
+              {
+                "name": "Downloads",
+                "value": 12000,
+                "children": [
+                  { "name": "ubuntu.iso", "value": 6000 },
+                  { "name": "dataset.zip", "value": 6000 }
+                ]
+              },
+              {
+                "name": "Projects",
+                "value": 8000,
+                "children": [
+                  { "name": "NextApp", "value": 4000 },
+                  { "name": "GoAPI", "value": 4000 }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Public",
+            "value": 20000,
+            "children": [
+              { "name": "Shared", "value": 15000 },
+              { "name": "Temp", "value": 5000 }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Windows",
+        "value": 25000,
+        "children": [
+          { "name": "System32", "value": 15000 },
+          { "name": "Temp", "value": 5000 },
+          { "name": "Logs", "value": 5000 }
+        ]
+      }
+    ]
+  }
+]
