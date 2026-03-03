@@ -139,3 +139,13 @@ O que o solver faz essencialmente é:
 1.  Montar K\
 2.  Aplicar vínculos\
 3.  Resolver o sistema linear
+
+## Matriz 3x3
+
+$$
+\begin{bmatrix}
+2 & -1 & 0 \\
+-1 & 2 & -1 \\
+0 & -1 & 1
+\end{bmatrix}
+$$
