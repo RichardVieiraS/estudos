@@ -1,0 +1,60 @@
+.markdown{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+
+}
+
+.principal{
+  width: 50vw;
+}
+
+.notation{
+  width: 50vw;
+}
+.markdown p {
+    margin-bottom: .5rem;
+}
+
+.markdown h2, 
+.markdown h3, 
+.markdown h4 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.markdown h1:not(:first-of-type) {
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
+
+.markdown :global(.katex-display + .katex-display) {
+  margin-top: 3rem;
+  font-size: 1rem;
+}
+
+
+.principal th,
+.principal td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+}
+
+.principal th {
+  text-align: center;
+}
+
+.principal td:first-child,
+.principal th:first-child {
+  text-align: center;
+  width: 80px;
+}
+
+.principal .katex {
+  font-size: 1rem;
+}
+
+.notation th,
+.notation td {
+  padding: 0.5rem;
+}

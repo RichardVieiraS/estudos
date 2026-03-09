@@ -1,0 +1,15 @@
+.markdown p {
+    margin-bottom: .5rem;
+}
+
+.markdown h2, 
+.markdown h3, 
+.markdown h4 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.markdown h1:not(:first-of-type) {
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
